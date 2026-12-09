@@ -1,5 +1,6 @@
 import { useDeferredValue, useMemo, useState } from 'react'
 import { CODE_CLOSE, CODE_OPEN, explain, type Lang } from './explain'
+import { Guide } from './guide/Guide'
 import { SAMPLES } from './samples'
 
 const CODE_KEY = 'linewise:code'
@@ -154,6 +155,7 @@ export default function App() {
       <footer className="foot" dir="ltr">
         Built by <a href="https://omar-walied-portfolio.vercel.app">Omar Waleed</a>. Linewise runs in your browser and never sends your code anywhere.
       </footer>
+      <Guide />
     </div>
   )
 }
